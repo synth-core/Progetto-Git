@@ -1,0 +1,1 @@
+console = ["ps4", "switch", "pc"]
